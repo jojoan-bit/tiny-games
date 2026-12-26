@@ -1,1 +1,71 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你最常聽到哪一句？</title><meta name="description" content="把大家每天都在說的話當真，看看會發生什麼事。"><meta property="og:title" content="你最常聽到哪一句？"><meta property="og:description" content="把大家每天都在說的話當真，看看會發生什麼事。"><meta property="og:url" content="https://jojoan-bit.github.io/tiny-games/"><link rel="canonical" href="https://jojoan-bit.github.io/tiny-games/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ffd23f'/%3E%3Ccircle cx='11' cy='14' r='2.5'/%3E%3Ccircle cx='21' cy='14' r='2.5'/%3E%3Cpath d='M10 22h12' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="phrase.css"></head><body><script>(()=>{const U="https://abacus.jasoncameron.dev/hit/tinygames-tpe26/",K="home",P=new URLSearchParams(location.search),L=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};if(P.get('me')==='1')L('me','1');const off=L('me')==='1'||navigator.webdriver,sent={};window.CT=k=>{if(off||sent[k])return;sent[k]=1;fetch(U+K+'.'+k,{keepalive:true}).catch(()=>{})};CT('view');CT('from.'+((P.get('s')||'').replace(/[^a-z0-9_]/gi,'').slice(0,20)||'direct'));addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-c]');if(t)CT(t.dataset.c)})})()</script><main><h1>你最常聽到哪一句？</h1><p class="lead">把大家每天都在說的話當真，看看會發生什麼事。</p><ul class="wall"><li><a class="say" href="say-fine" data-c="pick.say-fine">「我還可以」</a></li><li><a class="say" href="say-soon" data-c="pick.say-soon">「我快到了」</a></li><li><a class="say" href="say-brain" data-c="pick.say-brain">「資料都在我腦裡」</a></li><li><a class="say" href="say-any" data-c="pick.say-any">「都可以啊」</a></li><li><a class="say" href="say-payday" data-c="pick.say-payday">「月底再省一點」</a></li><li><a class="say" href="say-btw" data-c="pick.say-btw">「順便幫我一下」</a></li><li><a class="say" href="say-off" data-c="pick.say-off">「我等一下就下班」</a></li></ul><h2>下一句你來出</h2><p>到影片留言一句你最常聽到的，下一支就做它。</p><a class="go" href="https://www.youtube.com/channel/UCW7lJkF4k3Y1WLCI3hDHPlQ" data-c="channel" target="_blank" rel="noopener">去看影片</a><h2>影片裡的小遊戲</h2><p>一根手指就能玩，不用註冊。</p><a class="go" href="games" data-c="more">去玩</a></main></body></html>
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你們公司最重的一句</title>
+<meta name="description" content="8 句職場口頭禪，聽過就點一下，看看你們公司最重的是哪一句。">
+<meta property="og:title" content="你們公司也有人這樣說嗎？"><meta property="og:description" content="8 句職場口頭禪，聽過就點一下，看看你們公司最重的是哪一句。"><meta property="og:url" content="https://jojoan-bit.github.io/tiny-games/">
+<link rel="canonical" href="https://jojoan-bit.github.io/tiny-games/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ffd23f'/%3E%3Ccircle cx='11' cy='14' r='2.5'/%3E%3Ccircle cx='21' cy='14' r='2.5'/%3E%3Cpath d='M10 22h12' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--ink:#14110f;--sun:#ffd23f;--red:#c93620;--paper:#fff;--line:3px solid var(--ink)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sun);color:var(--ink);font:500 17px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+main{max-width:560px;margin:0 auto;padding:14px 16px 40px}
+h1{font-size:clamp(26px,7vw,36px);line-height:1.15;font-weight:900;margin:0;text-align:center;text-wrap:balance}
+p{margin:0}
+#game{display:flex;flex-direction:column;min-height:min(92svh,720px)}
+#stage{position:relative;flex:1;min-height:400px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+#q{position:relative;margin:12px 0 auto;font-weight:900;font-size:clamp(23px,6.6vw,30px);line-height:1.3;background:var(--paper);border:var(--line);border-radius:22px;padding:14px 22px;text-align:center;box-shadow:0 6px 0 var(--ink)}
+#pile{display:flex;flex-direction:column-reverse;align-items:center;margin-bottom:-6px}
+#pile b{font-size:13px;line-height:1.2;font-weight:800;background:var(--paper);border:2px solid var(--ink);border-radius:9px;padding:3px 10px;margin-top:-2px;white-space:nowrap}
+#pile b:nth-child(odd){transform:translateX(-7px) rotate(-1.5deg)}#pile b:nth-child(even){transform:translateX(8px) rotate(2deg);background:#fff3c4}
+#man{width:200px;height:auto;display:block}
+.drop{animation:d .3s cubic-bezier(.3,1.5,.6,1)}@keyframes d{from{translate:0 -120px}}
+#btns{display:grid;grid-template-columns:3fr 2fr;gap:12px;background:var(--sun);padding-top:14px;border-top:var(--line)}
+button,.go{font:inherit;font-weight:900;font-size:20px;line-height:1.2;min-height:60px;border:var(--line);border-radius:16px;background:var(--paper);color:var(--ink);cursor:pointer;padding:10px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.hot{background:var(--red);color:#fff}
+button:active,.go:active{translate:0 3px}
+:focus-visible{outline:4px solid var(--red);outline-offset:3px}.hot:focus-visible{outline-color:var(--ink)}
+#n{text-align:center;font-size:15px;margin-top:10px}
+#res h2{font-size:clamp(30px,8.5vw,42px);line-height:1.15;font-weight:900;margin:4px 0 14px;text-wrap:balance}
+#res h3{font-size:18px;font-weight:900;margin:0 0 4px}
+.card{background:var(--paper);border:var(--line);border-radius:18px;padding:16px 18px;margin-top:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.row>*{flex:1 1 200px;font-size:17px;min-height:52px}
+.svc .go{width:100%}
+#more{margin-top:44px;padding-top:20px;border-top:var(--line)}#more h3{font-size:18px;font-weight:900;margin:22px 0 10px}#more h3:first-child{margin-top:0}#more .go{margin-top:12px;min-height:52px;font-size:17px}
+.wall{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}.say{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;font-weight:800;font-size:16px;color:inherit;text-decoration:none;background:var(--paper);border:2px solid var(--ink);border-radius:14px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.drop{animation:none}}
+</style></head><body><script>(()=>{const U="https://abacus.jasoncameron.dev/hit/tinygames-tpe26/",K="home",P=new URLSearchParams(location.search),L=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};if(P.get('me')==='1')L('me','1');const off=L('me')==='1'||navigator.webdriver,sent={};window.CT=k=>{if(off||sent[k])return;sent[k]=1;fetch(U+K+'.'+k,{keepalive:true}).catch(()=>{})};CT('view');CT('from.'+((P.get('s')||'').replace(/[^a-z0-9_]/gi,'').slice(0,20)||'direct'));addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-c]');if(t)CT(t.dataset.c)})})()</script><main>
+<section id="game"><h1>你們公司也有人這樣說嗎？</h1>
+<div id="stage"><div id="q" aria-live="polite"></div><div id="pile"></div>
+<svg id="man" viewBox="0 0 170 150" role="img" aria-label="頂著一疊話的上班族"><path d="M18 150c0-38 26-54 67-54s67 16 67 54z" fill="#2f6fb5" stroke="#14110f" stroke-width="3"/><path d="M70 97l15 18 15-18" fill="#fff" stroke="#14110f" stroke-width="3" stroke-linejoin="round"/><path d="M85 115l-8 10 8 25 8-25z" fill="#c93620" stroke="#14110f" stroke-width="3" stroke-linejoin="round"/><rect x="42" y="8" width="86" height="88" rx="38" fill="#ffd9b3" stroke="#14110f" stroke-width="3"/><path d="M42 44c0-30 16-38 43-38s43 8 43 38c-10-14-22-17-43-17s-33 3-43 17z" fill="#14110f"/><g id="eyes"><circle cx="69" cy="54" r="5"/><circle cx="101" cy="54" r="5"/></g><path id="mouth" d="M72 76q13 6 26 0" fill="none" stroke="#14110f" stroke-width="4" stroke-linecap="round"/><path id="sweat" d="M120 40q9 13 0 18q-9-5 0-18z" fill="#6ec1ff" stroke="#14110f" stroke-width="2" opacity="0"/></svg></div>
+<div id="btns"><button class="hot" id="yes">我們公司也是</button><button id="no">沒聽過</button></div><p id="n"></p></section>
+<section id="res" hidden><p id="cnt"></p><h2 id="rt"></h2><p id="rd"></p>
+<div class="card"><h3>今天就能做的一件事</h3><p id="ra"></p></div>
+<div class="row"><button class="hot" id="copy">複製結果傳給同事</button><a class="go" id="vid" target="_blank" rel="noopener">看這句的影片</a><button id="again">再玩一次</button></div>
+<div class="card svc"><h3>做了還是卡住？</h3><p id="rs"></p><div class="row"><a class="go" id="ask" data-c="ask" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSe4Fc6QeY3A1SldfL8eZneijJljAYD4CRu7EZTlGbUPwuilwQ/viewform">寫一件最卡的事</a></div></div></section>
+<section id="more"><h3>其他聽過的話</h3><ul class="wall"><li><a class="say" href="say-fine" data-c="pick.say-fine">「我還可以」</a></li><li><a class="say" href="say-soon" data-c="pick.say-soon">「我快到了」</a></li><li><a class="say" href="say-brain" data-c="pick.say-brain">「資料都在我腦裡」</a></li><li><a class="say" href="say-any" data-c="pick.say-any">「都可以啊」</a></li><li><a class="say" href="say-payday" data-c="pick.say-payday">「月底再省一點」</a></li><li><a class="say" href="say-btw" data-c="pick.say-btw">「順便幫我一下」</a></li><li><a class="say" href="say-off" data-c="pick.say-off">「我等一下就下班」</a></li></ul><h3>影片裡的小遊戲</h3><p>一根手指就能玩，不用註冊。</p><a class="go" href="games" data-c="more">去玩</a></section>
+</main><script>{
+const $=i=>document.getElementById(i);
+const T={
+pass:['話每傳一手就少一點','交代的人以為講清楚了，做的人只拿到最後一手的版本。','下一次交代事情，請對方用自己的話講一遍給你聽，再開始做。','w281dInNPX8','可以把一張訂單從接單走到現場，看看它在哪一手變了樣。'],
+head:['事情只有一個人會','他在的時候一切正常，他請假那天大家只能等。','挑一件只有他會的事，請他做一次，你用手機錄下來，再寫成 5 個步驟。','xOPVuawknrA','可以陪那個人把會的事整理出來，讓第二個人也接得住。'],
+wait:['東西都在排隊','沒有人偷懶，事情只是停在兩個人中間。','找出現在停最久的一件，寫上「在等誰」和「等到哪一天」，貼在看得到的地方。','vsIv9VFeJog','可以跟著一件工作走一遍，量它真正在做的時間和在等的時間。'],
+cut:['手上的事一直被打斷','每件都只要五分鐘，加起來就是一個下午。','今天先把插進來的事記在一張紙上，下班前數一數有幾件、是誰的。','9rboMFJVLsw','可以一起訂出什麼事能插隊、什麼事要排隊。']};
+const Q=[['資料都在我腦裡','head'],['我有交代下去了','pass'],['這個先放著','wait'],['再改一版就好','cut'],['我們一直都這樣做','head'],['群組有講啊','pass'],['快好了，再等一下','wait'],['順便幫我一下','cut']];
+let i,hit,top,tie;
+const ct=k=>window.CT&&window.CT(k);
+const show=()=>{$('q').textContent='「'+Q[i][0]+'」';$('n').textContent='第 '+(i+1)+' 句，共 '+Q.length+' 句'};
+const face=()=>{const n=hit.length;$('eyes').setAttribute('transform','translate(0 '+n+')');$('mouth').setAttribute('d',n<2?'M72 76q13 6 26 0':n<5?'M72 78h26':'M72 82q13 -12 26 0');$('sweat').setAttribute('opacity',n>3?1:0)};
+const start=()=>{i=0;hit=[];$('pile').textContent='';$('res').hidden=true;$('game').hidden=false;face();show()};
+const end=()=>{const c={};hit.forEach(h=>c[h[1]]=(c[h[1]]||0)+1);top=Object.keys(c).sort((a,b)=>c[b]-c[a])[0];tie=Object.values(c).filter(v=>v===c[top]).length>1;
+ ct('finish');$('game').hidden=true;$('res').hidden=false;
+ $('cnt').textContent=hit.length?'8 句裡你聽過 '+hit.length+(tie?' 句，好幾種一樣重。先處理這一種：':' 句，最重的是：'):'8 句裡你一句都沒聽過。';
+ const t=T[top];$('rt').textContent=t?t[0]:'你們公司很少見';$('rd').textContent=t?t[1]:'也可能是大家沒有當著你的面說。';
+ $('ra').textContent=t?t[2]:'把這 8 句傳給最資淺的同事，看他聽過幾句。';
+ $('vid').hidden=!t;if(t)$('vid').href='https://youtube.com/shorts/'+t[3];
+ document.querySelector('.svc').hidden=!t;$('rs').textContent=t?'有人'+t[4]:'';$('copy').textContent='複製結果傳給同事';scrollTo(0,0)};
+const go=y=>{if(i===0)ct('play');if(y){hit.push(Q[i]);const b=document.createElement('b');b.textContent=Q[i][0];b.className='drop';$('pile').append(b)}face();if(++i<Q.length)show();else end()};
+$('yes').onclick=()=>go(1);$('no').onclick=()=>go(0);$('again').onclick=start;$('vid').onclick=()=>ct('video');
+$('copy').onclick=async()=>{ct('share');const s=(hit.length?'8 句職場口頭禪我聽過 '+hit.length+' 句，'+(tie?'我們先處理':'我們最重的是')+'「'+T[top][0]+'」。':'8 句職場口頭禪我一句都沒聽過。')+'你聽過幾句？https://jojoan-bit.github.io/tiny-games/?s=share';try{await navigator.clipboard.writeText(s);$('copy').textContent='已複製'}catch(e){$('copy').textContent='這個瀏覽器不能複製'}};
+start();
+}</script></body></html>
